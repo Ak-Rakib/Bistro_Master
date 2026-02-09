@@ -1,0 +1,7 @@
+{
+  "name": "BistroMaster Admin Pro",
+  "description": "A comprehensive restaurant administration dashboard featuring menu management, real-time order tracking, reservation handling, and AI-powered business insights using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
